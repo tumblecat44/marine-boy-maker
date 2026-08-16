@@ -1,0 +1,33 @@
+# deps / build
+node_modules/
+dist/
+*.local
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# vercel / local agents
+.vercel
+.serena/
+
+# local notes / internal review
+STATE.md
+gauntlet/
+docs/*.pdf
+
+# MediaPipe runtime files (copied or downloaded on postinstall)
+public/mediapipe/*.task
+public/mediapipe/*.tflite
+public/mediapipe/wasm/
+
+# unused design-reference stills
+public/deck/bar-*.jpg
+public/deck/race-w*.png
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/

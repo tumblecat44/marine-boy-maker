@@ -1,0 +1,19 @@
+Marine Boy Maker
+Copyright (c) 2026 tumblecat44
+
+This project vendors and downloads third-party files at install time.
+
+MediaPipe Tasks Vision
+Copyright (c) Google LLC
+License: Apache License 2.0
+https://github.com/google-ai-edge/mediapipe
+https://developers.google.com/mediapipe
+
+On `npm install`, `scripts/vendor-mediapipe.mjs` copies WASM from
+`@mediapipe/tasks-vision` and downloads:
+
+- pose_landmarker_lite.task
+- selfie_segmenter_landscape.tflite
+
+from Google Cloud Storage (`storage.googleapis.com/mediapipe-models`).
+Those files remain under their upstream Apache-2.0 terms.
